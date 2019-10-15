@@ -32,6 +32,10 @@ https://hooyubusiness.com/
 
 
 # Solution
+
+[Project overview](https://docs.google.com/drawings/d/1z_vlyabMMc5VBtUcTnw5VLASBl0AO_C9Ge3WOlFHpX8/edit?usp=sharing)
+
+
 # Business model
 # technical requests
 # Costs
