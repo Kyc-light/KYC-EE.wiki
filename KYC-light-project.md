@@ -38,7 +38,7 @@ The key success factor of the solution is the automatize all processes as much a
 [Project overview](https://docs.google.com/drawings/d/1z_vlyabMMc5VBtUcTnw5VLASBl0AO_C9Ge3WOlFHpX8/edit?usp=sharing)
 ![KCY light](https://user-images.githubusercontent.com/54204543/66826891-3102be00-ef56-11e9-8d38-54c334ef68a8.jpg)
 
-Key characteristics 
+# Key characteristics 
 
 Security
 
