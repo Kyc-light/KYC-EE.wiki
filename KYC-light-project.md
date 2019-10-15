@@ -46,9 +46,11 @@ Easy integration
 
 Reference data connectivity
 
-Technology used
+Technology
 
 Price
+
+# Technology used
 
 Face recognition software
 
