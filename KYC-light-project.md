@@ -33,10 +33,13 @@ https://hooyubusiness.com/
 
 # Solution
 
+The key success factor of the solution is the automatize all processes as much as possible. One of the most sensitive components is the face recognition software due to the inaccuracy of outcomes: it is not uncommon that ID verification companies consider a very positive result when the software achieves 30% of success. The consequence of this low success rate is the necessity to use a manual process to recheck the images submitted by customers.
+   
 [Project overview](https://docs.google.com/drawings/d/1z_vlyabMMc5VBtUcTnw5VLASBl0AO_C9Ge3WOlFHpX8/edit?usp=sharing)
 ![KCY light](https://user-images.githubusercontent.com/54204543/66826891-3102be00-ef56-11e9-8d38-54c334ef68a8.jpg)
 
-Face recognition 
+Face recognition software
+
 
 <img width="1402" alt="Screenshot 2019-10-15 at 15 25 03" src="https://user-images.githubusercontent.com/54204543/66831505-7af0a180-ef60-11e9-8262-a910cdad29f3.png">
 
